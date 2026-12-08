@@ -22,11 +22,11 @@ A: The answer is the North Pole.
 100: It is a big bird. Many people in America eat it at Christmas.
 A: The answer is turkey.
 
-200: In Japan, many people eat this on Christmas. It is fried chicken from a famous shop.
-A: The answer is KFC (Kentucky Fried Chicken).
+200: It is a sweet drink. It is made with milk, eggs and sugar. We drink it at Christmas.
+A: The answer is egg nog.
 
-300: Japanese Christmas cake is white and red. It has cream and these red fruits on top.
-A: The answer is strawberries.
+300: This candy is red and white. It is longer than a lollipop. It looks like the letter J.
+A: The answer is a candy cane.
 
 400: Children leave these for Santa on Christmas Eve. They are eaten with a glass of milk.
 A: The answer is cookies.
@@ -53,8 +53,8 @@ A: The answer is a wreath.
 
 # Christmas Words
 
-100: What is "Christmas" in Japanese?
-A: The answer is クリスマス.
+100: On December 25, we say "Merry ___!"
+A: The answer is Christmas.
 
 200: What month is Christmas in?
 A: The answer is December.
