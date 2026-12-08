@@ -48,7 +48,7 @@ A: The answer is October.
 400: It is brown. It is sweet. Many people love it.
 A: The answer is chocolate.
 
-300: Children wear this on Halloween.
+500: Children wear this on Halloween.
 A: The answer is a costume.
 
 # Costumes

@@ -1,0 +1,91 @@
+Title: Christmas - All Grades Junior High
+
+# Santa Claus
+
+100: He has a white beard. He wears red clothes. He says "Ho, ho, ho!"
+A: The answer is Santa Claus.
+
+200: Santa rides in this. It flies in the sky.
+A: The answer is a sleigh.
+
+300: Santa came to my house last night. He came down this and left presents.
+A: The answer is the chimney.
+
+400: Santa's sleigh is pulled by these animals. The most famous one has a red nose.
+A: The answer is reindeer. (Rudolph has the red nose.)
+
+500: This is the place where Santa is said to live. It is the coldest place at the top of the world.
+A: The answer is the North Pole.
+
+# Christmas Food
+
+100: It is a big bird. Many people in America eat it at Christmas.
+A: The answer is turkey.
+
+200: In Japan, many people eat this on Christmas. It is fried chicken from a famous shop.
+A: The answer is KFC (Kentucky Fried Chicken).
+
+300: Japanese Christmas cake is white and red. It has cream and these red fruits on top.
+A: The answer is strawberries.
+
+400: Children leave these for Santa on Christmas Eve. They are eaten with a glass of milk.
+A: The answer is cookies.
+
+500: This cookie is shaped like a little man. It has been made with a brown spice for hundreds of years.
+A: The answer is a gingerbread man.
+
+# Decorations
+
+100: It is green. It is a big tree. We put lights on it at Christmas.
+A: The answer is a Christmas tree.
+
+200: This is on the top of the Christmas tree. It is yellow and shines.
+A: The answer is a star.
+
+300: Long ago, people used candles on Christmas trees. Now we use these. They are safer and brighter.
+A: The answer is lights (Christmas lights).
+
+400: If two people stand under this plant, they have to kiss.
+A: The answer is mistletoe.
+
+500: This is a round decoration that is hung on a door. It is made from green leaves.
+A: The answer is a wreath.
+
+# Christmas Words
+
+100: What is "Christmas" in Japanese?
+A: The answer is クリスマス.
+
+200: What month is Christmas in?
+A: The answer is December.
+
+300: The day before Christmas is called this.
+A: The answer is Christmas Eve.
+
+400: Children hang this by the fireplace. It is a big sock that Santa fills with presents.
+A: The answer is a stocking.
+
+500: This is the word for Santa's helpers who have been making toys all year.
+A: The answer is elves. (One is an elf.)
+
+# Winter Fun
+
+100: It is white and cold. It falls from the sky in winter.
+A: The answer is snow.
+
+200: You make it with snow. It has a carrot nose.
+A: The answer is a snowman.
+
+300: Last winter, I went to Hokkaido. I went down a snowy mountain on two long boards. I went ___.
+A: The answer is skiing.
+
+400: This is a fight that is played with balls of snow. Have you ever played it?
+A: The answer is a snowball fight.
+
+500: This famous song, which is sung at Christmas, is about bells ringing. "Jingle ___, jingle ___..."
+A: The answer is "Jingle Bells."
+
+# Around the World
+
+final: This country, where Santa Claus is said to live in the town of Rovaniemi, is famous for saunas and the Northern Lights.
+A: The answer is Finland.
